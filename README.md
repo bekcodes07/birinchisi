@@ -1,0 +1,2 @@
+# birinchisi
+obuna boling
